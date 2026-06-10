@@ -1,0 +1,9 @@
+{
+  "name": "zhua-stack-vercel-preview",
+  "version": "0.1.0",
+  "private": true,
+  "description": "爪栈 Vercel 静态预览入口",
+  "scripts": {
+    "check": "node -e \"JSON.parse(require('fs').readFileSync('vercel.json','utf8')); console.log('ok')\""
+  }
+}
